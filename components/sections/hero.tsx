@@ -147,7 +147,7 @@ export function Hero() {
 
     if (hasLoader()) {
       unsubscribe = onLoaderComplete(play)
-      timer = window.setTimeout(play, 9000)
+      timer = window.setTimeout(play, 4500)
     } else {
       play()
     }

@@ -14,12 +14,12 @@ const POSITIONS = [0, 0.25, 0.5, 0.75, 1]
 /* ─── digits 0-9 rendered inside each viewport ─── */
 const DIGITS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 
-/* ─── timing ─── */
-const STEP_DURATION = 1.0
-const STEP_GAP = 0.15
-const LEAD_IN = 0.45
-const NUMBER_EXIT_DURATION = 0.35
-const CURTAIN_DURATION = 1.0
+/* ─── timing (~3.00s total) ─── */
+const STEP_DURATION = 0.42
+const STEP_GAP = 0.06
+const LEAD_IN = 0.15
+const NUMBER_EXIT_DURATION = 0.25
+const CURTAIN_DURATION = 0.68
 
 const REDUCED_MOTION_QUERY = '(prefers-reduced-motion: reduce)'
 
@@ -118,7 +118,7 @@ export function SiteLoader() {
       unlockPage()
       container.style.display = 'none'
       markLoaderComplete()
-    }, 12000)
+    }, 6000)
 
     return () => window.clearTimeout(failsafe)
   }, [])
